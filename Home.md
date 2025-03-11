@@ -522,7 +522,7 @@ For Part 2 of this lab we had some difficulties with getting our code to success
 
 The aim of this lab was to work on our program structuring. We did this by creating three programs with three circuits. We used the first circuit to create an algorithm to read the distance from the ultrasonic sensor and send over serial communications. For this part we found that the sensor has very good resolution, and is usually accurate down to a millimeter as long as the object is not angled and held steady. For part two we used the second circuit to create a program to make two motors move as if a robot were turning left, right, and going backwards or forwards, at three different speeds. For the last section of part three, we combined the first two circuits and created a program that would shut off the motors when the ultrasonic sensor measured a distance of less than 10 cm. All final code is shown in the test results section above, and all runs of the code were successful. 
 
-#References
+# References
 
 ChatGPT. (2025, March 10). Explanation of the deadband threshold effect in PWM motor control. ChatGPT conversation.
 
