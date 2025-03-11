@@ -9,7 +9,8 @@ The goal for this lab was to learn about program structure, how to use ultrasoni
 # Materials
 From the SparkFun Inventor’s kit, we needed: redboard, HC-SR04 ultrasonic sensor, two motors, and a motor driver
 
-#Methods
+# Methods
+
 ## Assembly Procedures
 Part 1
 1. For part 1 of the lab, we constructed a simple circuit that controlled an ultrasonic sensor HC-SR04 (distance sensor). We used the diagram in figure ______. The completed circuit is shown in figure ____.
