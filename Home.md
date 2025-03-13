@@ -36,7 +36,7 @@ From the SparkFun Inventor’s kit, we needed: redboard, HC-SR04 ultrasonic sens
 1. For part 2 of the lab, we built a circuit to control two motors. The circuit included a Motor Driver along with two motors. We based our circuit on the diagram shown in figure 3. Our circuit is shown in figure 4.
 
 <p align="center">
-<img width=50% src="">
+<img width=50% src="https://github.com/natwillett/BAE-305-SP25-Lab6/blob/main/Circuit%202%20Diagram">
 </p>
 <p align="center">
   <em>Figure 3: Diagram of Circuit 2 from Lab 6 Manual</em>
