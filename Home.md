@@ -45,11 +45,11 @@ From the SparkFun Inventor’s kit, we needed: redboard, HC-SR04 ultrasonic sens
 1. A computer running Arduino IDE
 
 ## Test Procedures
-Part 1
+**Part 1**
 1. To test the code for the distance sensor, we used a ruler to place a flat object at a known distance from the sensor. We used a flat object to control for any curvatures that could affect distance readings. Then, we confirmed that the distance reported by the Serial Monitor matched the known distance. We determined that the sensor was accurate within a couple of tenths of a centimeter.
 2. To qualitatively test how precise our code and sensor was, we tried moving the flat object small distances to see how the outputs from the Serial Monitor changed. We determined that it is somewhat precise. When we moved our object by a millimeter, the reading changed by 0.2 cm. We determined that these discrepancies in distance were due to the time it takes for an ultrasonic pulse to hit an object and come back.
 
-Part 2
+**Part 2**
 1. We wanted to make sure that our motors could move so that a robot could go straight, backward, left, and right. To test this, we gave commands to the Serial Monitor on Arduino IDE. The command included the distance and the direction. An example command is “_____”, which tells it to _____.
 2. After adjusting our code to include speed, we tested it by inputting commands in the Serial Monitor on Arduino IDE. The command now included distance, direction, and speed. An example command is “_____,” which tells it to ______. The code editing process was iterative. We would run the code over and over with new edits to determine what needed to change. Ultimately, our computer crashed while we worked on the speed control, so we completed the remainder of this lab with Jake and Charlie.
 3. After mastering the speed control, we were heavily involved in the testing process for the distance dependent motor control. When an object was within 10 cm, we wanted the motors to stop moving. To test this, we would run the code with the object far away and the motors would begin to move. Then, we would bring an object close to the distance sensor and see if the motors stopped. We also tested to see if the motors would remain still if there was already an object too close to the sensor when you ran the code. We tested the code by running it under different circumstances, monitoring the circuit's behavior, then editing the code based what happened.
