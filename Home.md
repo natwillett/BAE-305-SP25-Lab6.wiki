@@ -215,9 +215,9 @@ void leftMotor(int motorSpeed)                        //function for driving the
 }
 ```
 
-3. After learning how to control the movement of the motor, we then edited our code to control the speed of the motor. We included a place for users to input their desired speed, then used their input to send a signal to the motors. While working on this part of the code, our computer crashed, and we began working with Jake and Charlie. With them, we developed the code shown in the Test Results.
+3. After learning how to control the movement of the motor, we then edited our code to control the speed of the motor. We included a place for users to input their desired speed, which was turned into a variable that adjusted the speed of the motors. While working on this part of the code, our computer crashed, and we began working with Jake and Charlie. With them, we developed the code shown in the Test Results.
 
-4. After learning how to control the speed of the motors, we edited the code so that the motors would stop once the distance sensor measured less than 10 cm. Again, this part of the code was developed with Jake and Charlie. The code that was written is shown in the Test Results.
+4. After learning how to control the speed of the motors, we edited the code so that the motors would stop once the distance sensor measured less than 10 cm. We did this by writing an if statement that would set the motor speed to zero if the distance was less than 10. Again, this part of the code was developed with Jake and Charlie. The code that was written is shown in the Test Results.
 
 
 
