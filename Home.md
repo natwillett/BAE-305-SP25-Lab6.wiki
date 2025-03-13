@@ -16,12 +16,11 @@ From the SparkFun Inventor’s kit, we needed: redboard, HC-SR04 ultrasonic sens
 1. For part 1 of the lab, we constructed a simple circuit that controlled an ultrasonic sensor HC-SR04 (distance sensor). The circuit diagram is shown in figure 1. The completed circuit is shown in figure 2.
 
 
-
 <p align="center">
 <img width=50% src="https://github.com/natwillett/BAE-305-SP25-Lab6/blob/main/Circuit%201%20Diagram">
 </p>
 <p align="center">
-  <em>Figure 2: Completed Circuit 1</em>
+  <em>Figure 1: Diagram of Circuit 1</em>
 </p>
 
 2. Then we used the Arduino IDE software to create an algorithm that could read the distance with the sensor, then send that value back to the computer. The Serial Monitor on Arduino IDE would report the distances in centimeters. The code that we developed is shown below??????
