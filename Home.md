@@ -705,4 +705,5 @@ The aim of this lab was to work on our program structuring. We did this by creat
 # References
 
 ChatGPT. (2025, March 10). Explanation of the deadband threshold effect in PWM motor control. ChatGPT conversation.
+Carlos Jarro. (2025, March). Lab 6 - Moving with Purpose: Sensing and Mobility for Basic Robot Applications
 
