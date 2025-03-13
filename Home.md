@@ -1,4 +1,4 @@
-# Laboratory Report for Lab 2 of BAE305 Spring 2025
+# Laboratory Report for Lab 6 of BAE305 Spring 2025
 # Lab 6 – Moving with Purpose: Sensing and Mobility
 * By: Abbie Davidson and Natalie Willett
 
