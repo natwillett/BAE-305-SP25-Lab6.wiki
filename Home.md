@@ -13,7 +13,7 @@ From the SparkFun Inventor’s kit, we needed: redboard, HC-SR04 ultrasonic sens
 
 ## Assembly Procedures
 Part 1
-1. For part 1 of the lab, we constructed a simple circuit that controlled an ultrasonic sensor HC-SR04 (distance sensor). We used the diagram in figure ______. The completed circuit is shown in figure ____.
+1. For part 1 of the lab, we constructed a simple circuit that controlled an ultrasonic sensor HC-SR04 (distance sensor). The completed circuit is shown in figure 2.
 
 <p align="center">
 <img width=50% src="https://github.com/natwillett/BAE-305-SP25-Lab6/blob/main/Circuit%201%20Picture.JPG">
