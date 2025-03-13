@@ -50,7 +50,7 @@ From the SparkFun Inventor’s kit, we needed: redboard, HC-SR04 ultrasonic sens
   <em>Figure 4: Completed Circuit 2</em>
 </p>
 
-2. Then we created a program to control the movement of the motors using Arduino IDE. We pasted a large portion of this code from a website called "SparkFun", then we edited it so that we no longer received input from a switch. Our completed code can be found in the test results. The source code is pasted below:
+2. Then we created a program to control the movement of the motors using Arduino IDE. We pasted a large portion of this code from a website called "SparkFun", then we edited it so that we no longer received input from a switch. Our completed code can be found in the test results. The source code from Arduino IDE Project Hub is pasted below:
 
 ```cpp
 /*
@@ -215,9 +215,9 @@ void leftMotor(int motorSpeed)                        //function for driving the
 }
 ```
 
-3. After learning how to control the movement of the motor, we then edited our code to control the speed of the motor. To do this, we implemented a while loop ______. We also included  ____. While working on this part of the code, our computer crashed, and we began working with another group. With them, we developed the code shown below:
+3. After learning how to control the movement of the motor, we then edited our code to control the speed of the motor. We included a place for users to input their desired speed, then used their input to send a signal to the motors. While working on this part of the code, our computer crashed, and we began working with Jake and Charlie. With them, we developed the code shown in the Test Results.
 
-4. After learning how to control the speed of the motors, we edited the code so that the motors would stop once the distance sensor measured less than 10 cm. We did this by including _____.
+4. After learning how to control the speed of the motors, we edited the code so that the motors would stop once the distance sensor measured less than 10 cm. Again, this part of the code was developed with Jake and Charlie. The code that was written is shown in the Test Results.
 
 
 
@@ -234,7 +234,7 @@ void leftMotor(int motorSpeed)                        //function for driving the
 1. We wanted to make sure that our motors could move so that a robot could go straight, backward, left, and right. To test this, we gave commands to the Serial Monitor on Arduino IDE. The command included the distance and the direction. An example command is “f 50”, which tells the motors to move forward for a time duration of 50. If the code did not work, we troubleshooted and rewrote sections until the code accomplished its task.
 
 
-2. After adjusting our code to include speed, we tested it by inputting commands in the Serial Monitor on Arduino IDE. The command now included distance, direction, and speed. An example command is “f 50 m,” which tells it to move forward for a time duration of 50 at medium speed. The code editing process was iterative. We would run the code over and over with new edits to determine what needed to change. Ultimately, our computer crashed while we worked on the speed control, so we completed the remainder of this lab with Jake and Charlie.
+2. After adjusting our code to include speed, we tested it by inputting commands in the Serial Monitor on Arduino IDE. The command now included distance, direction, and speed. An example command is “f 200 50,” which tells it to move forward for a time duration of 50 at a motor speed of 200. The code editing process was iterative. We would run the code over and over with new edits to determine what needed to change. Ultimately, our computer crashed while we worked on the speed control, so we completed the remainder of this lab with Jake and Charlie.
 
 
 3. After mastering the speed control, we were heavily involved in the testing process for the distance dependent motor control. When an object was within 10 cm, we wanted the motors to stop moving. To test this, we would run the code with the object far away and the motors would begin to move. Then, we would bring an object close to the distance sensor and see if the motors stopped. We also tested to see if the motors would remain still if there was already an object too close to the sensor when you ran the code. We tested the code by running it under different circumstances, monitoring the circuit's behavior, then editing the code based what happened.
