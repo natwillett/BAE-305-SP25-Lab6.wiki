@@ -13,7 +13,7 @@ From the SparkFun Inventor’s kit, we needed: redboard, HC-SR04 ultrasonic sens
 
 ## Assembly Procedures
 **Part 1**
-1. For part 1 of the lab, we constructed a simple circuit using a Reboard that controlled an ultrasonic sensor HC-SR04 (distance sensor). The circuit diagram is shown in Figure 1. The completed circuit is shown in Figure 2.
+1. For part 1 of the lab, we constructed a simple circuit using a Reboard that controlled an ultrasonic sensor HC-SR04 (distance sensor). The circuit diagram from Dr. Jarro's lab manual is shown in Figure 1. The completed circuit is shown in Figure 2.
 
 
 <p align="center">
@@ -33,7 +33,7 @@ From the SparkFun Inventor’s kit, we needed: redboard, HC-SR04 ultrasonic sens
 2. Then we used the Arduino IDE software to create an algorithm that could read the distance with the sensor, then send that value back to the computer. The Serial Monitor on Arduino IDE would report the distances in centimeters. The code that we developed is shown in the Test Procedures.
 
 **Part 2**
-1. For part 2 of the lab, we built a circuit to control two motors. The circuit included a Motor Driver along with two motors. We based our circuit on the diagram in the lab manual shown in figure 3; however, we did not include the switch. Our circuit is shown in figure 4.
+1. For part 2 of the lab, we built a circuit to control two motors. The circuit included a Motor Driver along with two motors. We based our circuit on the diagram in Dr. Jarro's lab manual shown in figure 3; however, we did not include the switch. Our circuit is shown in figure 4.
 
 <p align="center">
 <img width=50% src="https://github.com/natwillett/BAE-305-SP25-Lab6/blob/main/Circuit%202%20Diagram">
@@ -710,5 +710,6 @@ The aim of this lab was to work on our program structuring. We did this by creat
 # References
 
 ChatGPT. (2025, March 10). Explanation of the deadband threshold effect in PWM motor control. ChatGPT conversation.
+
 Carlos Jarro. (2025, March). Lab 6 - Moving with Purpose: Sensing and Mobility for Basic Robot Applications
 
