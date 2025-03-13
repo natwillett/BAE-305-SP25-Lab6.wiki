@@ -12,8 +12,8 @@ From the SparkFun Inventor’s kit, we needed: redboard, HC-SR04 ultrasonic sens
 # Methods
 
 ## Assembly Procedures
-Part 1
-1. For part 1 of the lab, we constructed a simple circuit that controlled an ultrasonic sensor HC-SR04 (distance sensor). The circuit diagram is shown in figure ______. The completed circuit is shown in figure 2.
+**Part 1**
+1. For part 1 of the lab, we constructed a simple circuit that controlled an ultrasonic sensor HC-SR04 (distance sensor). The circuit diagram is shown in figure 1. The completed circuit is shown in figure 2.
 
 <p align="center">
 <img width=50% src="https://github.com/natwillett/BAE-305-SP25-Lab6/blob/main/Circuit%201%20Picture.JPG">
@@ -24,8 +24,8 @@ Part 1
 
 2. Then we used the Arduino IDE software to create an algorithm that could read the distance with the sensor, then send that value back to the computer. The Serial Monitor on Arduino IDE would report the distances in centimeters. The code that we developed is shown below??????
 
-Part 2
-1. For part 2 of the lab, we built a circuit to control two motors. The circuit included a Motor Driver along with two motors. We based our circuit on the diagram shown in figure ____. Our circuit is shown in figure ______.
+**Part 2**
+1. For part 2 of the lab, we built a circuit to control two motors. The circuit included a Motor Driver along with two motors. We based our circuit on the diagram shown in figure 3. Our circuit is shown in figure 4.
 
 <p align="center">
 <img width=50% src="https://github.com/natwillett/BAE-305-SP25-Lab6/blob/main/Circuit%202%20Picture.JPG">
@@ -34,10 +34,10 @@ Part 2
   <em>Figure 4: Completed Circuit 2</em>
 </p>
 
-2. Then we created a program to control the movement of the motors using Arduino IDE. We pasted a large portion of this code from ______, then we edited it so that we no longer received input from a switch. The code is pasted below:
-3. After learning how to control the movement of the motor, we then edited our code to control the speed of the motor. To do this, we implemented a while loop ______. We also included  The code is shown below:
+2. Then we created a program to control the movement of the motors using Arduino IDE. We pasted a large portion of this code from ______, then we edited it so that we no longer received input from a switch, Our completed code can be found in the test results. The source code is pasted below:
+3. After learning how to control the movement of the motor, we then edited our code to control the speed of the motor. To do this, we implemented a while loop ______. We also included  ____. While working on this part of the code, our computer crashed, and we began working with another group. With them, we developed the code shown below:
 
-
+4. After learning how to control the speed of the motors, we edited the code so that the motors would stop once the distance sensor measured less than 10 cm. We did this by including _____.
 
 
 
@@ -46,13 +46,13 @@ Part 2
 
 ## Test Procedures
 Part 1
-1. To test our code, we used a ruler to place a flat object at a known distance from the sensor. ________ We used a flat object to control for the ______.
-2. To qualitatively test how precise our code and sensor was, we tried moving the flat object small distances to see how the outputs from the Serial Monitor changed. We determined that ________.
+1. To test the code for the distance sensor, we used a ruler to place a flat object at a known distance from the sensor. We used a flat object to control for any curvatures that could affect distance readings. Then, we confirmed that the distance reported by the Serial Monitor matched the known distance. We determined that the sensor was accurate within a couple of tenths of a centimeter.
+2. To qualitatively test how precise our code and sensor was, we tried moving the flat object small distances to see how the outputs from the Serial Monitor changed. We determined that it is somewhat precise. When we moved our object by a millimeter, the reading changed by 0.2 cm. We determined that these discrepancies in distance were due to the time it takes for an ultrasonic pulse to hit an object and come back.
 
 Part 2
 1. We wanted to make sure that our motors could move so that a robot could go straight, backward, left, and right. To test this, we gave commands to the Serial Monitor on Arduino IDE. The command included the distance and the direction. An example command is “_____”, which tells it to _____.
-2. After adjusting our code to include speed, we tested it by inputting commands in the Serial Monitor on Arduino IDE. The command now included distance, direction, and speed. An example command is “_____,” which tells it to ______. 
-3. Our computer crashed after
+2. After adjusting our code to include speed, we tested it by inputting commands in the Serial Monitor on Arduino IDE. The command now included distance, direction, and speed. An example command is “_____,” which tells it to ______. The code editing process was iterative. We would run the code over and over with new edits to determine what needed to change. Ultimately, our computer crashed while we worked on the speed control, so we completed the remainder of this lab with Jake and Charlie.
+3. After mastering the speed control, we were heavily involved in the testing process for the distance dependent motor control. When an object was within 10 cm, we wanted the motors to stop moving. To test this, we would run the code with the object far away and the motors would begin to move. Then, we would bring an object close to the distance sensor and see if the motors stopped. We also tested to see if the motors would remain still if there was already an object too close to the sensor when you ran the code. We tested the code by running it under different circumstances, monitoring the circuit's behavior, then editing the code based what happened.
 
 # Test Results
 
