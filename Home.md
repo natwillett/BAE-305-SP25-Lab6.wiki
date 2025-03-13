@@ -24,7 +24,7 @@ From the SparkFun Inventor’s kit, we needed: redboard, HC-SR04 ultrasonic sens
 
 
 <p align="center">
-<img width=50% src="https://github.com/natwillett/BAE-305-SP25-Lab6/blob/main/Circuit%201%20Picture.JPG">
+<img width=50% src="https://github.com/natwillett/BAE-305-SP25-Lab6/blob/main/Circuit%201%20Diagram">
 </p>
 <p align="center">
   <em>Figure 2: Completed Circuit 1</em>
